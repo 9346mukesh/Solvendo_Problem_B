@@ -1,0 +1,5 @@
+{
+  "expected_correct": 29.1,
+  "expected_brier": 0.05,
+  "how_you_measured": "Expected correct is the sum of the 30 stated confidence values (29.1), treating each as the probability that its selected verdict is correct. Expected Brier is the mean three-class Brier score implied by each forecast: I assign the selected verdict probability c and divide the remaining 1-c equally across the other two verdicts, then use the proper-score expectation 1 - [c^2 + 2*((1-c)/2)^2]. The resulting mean is rounded to two decimals (0.05). Confidence is lower for claims that cannot be settled from public primary records, especially the staffing claim."
+}
